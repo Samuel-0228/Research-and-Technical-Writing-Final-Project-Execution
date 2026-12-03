@@ -77,11 +77,10 @@
 | :--- | :--- | :--- | :--- | :--- |
 | `dec_reg` | `E1_1` | Decision affected: Course registration / course load | Numeric | Nominal |
 | `dec_drop` | `E1_2` | Decision affected: Dropping or adding a course | Numeric | Nominal |
-| `dec_inst` | `E1_3` | Decision affected: Choosing an instructor | Numeric | Nominal |
+| `dec_inst` | `E1_3` | Decision affected: Choosing an instructor when adding a course (ADD) | Numeric | Nominal |
 | `dec_dept` | `E1_4` | Decision affected: Department preference / Freshman placement | Numeric | Nominal |
-| `dec_sect` | `E1_5` | Decision affected: Section assignment or transfer | Numeric | Nominal |
-| `dec_mat` | `E1_6` | Decision affected: Study materials selection | Numeric | Nominal |
-| `dec_none` | `E1_7` | Decision affected: None of the above | Numeric | Nominal |
+| `dec_mat` | `E1_5` | Decision affected: Study materials selection | Numeric | Nominal |
+| `dec_none` | `E1_6` | Decision affected: None of the above | Numeric | Nominal |
 
 ### E2. Influence Ratings (`1 = Not at all` to `5 = Very strongly`, `99 = N/A`, `-99 = Missing`)
 
@@ -89,10 +88,9 @@
 | :--- | :--- | :--- | :--- | :--- |
 | `inf_reg` | `E2_1` | Influence rating: Course registration / load | Numeric | Ordinal |
 | `inf_drop` | `E2_2` | Influence rating: Dropping or adding a course | Numeric | Ordinal |
-| `inf_inst` | `E2_3` | Influence rating: Instructor choice | Numeric | Ordinal |
+| `inf_inst` | `E2_3` | Influence rating: Instructor choice when adding a course (ADD) | Numeric | Ordinal |
 | `inf_dept` | `E2_4` | Influence rating: Department preference (Freshman) | Numeric | Ordinal |
-| `inf_sect` | `E2_5` | Influence rating: Section assignment | Numeric | Ordinal |
-| `inf_mat` | `E2_6` | Influence rating: Study materials selection | Numeric | Ordinal |
+| `inf_mat` | `E2_5` | Influence rating: Study materials selection | Numeric | Ordinal |
 
 ---
 
@@ -144,11 +142,11 @@ VARIABLE LABELS
   rely_mean      'Composite Reliance on Telegram Advice (Mean)'.
 
 * 3. Compute count indicators for RQ2.
-COMPUTE dec_total = SUM(dec_reg, dec_drop, dec_inst, dec_dept, dec_sect, dec_mat).
+COMPUTE dec_total = SUM(dec_reg, dec_drop, dec_inst, dec_dept, dec_mat).
 COMPUTE neg_total = SUM(neg_course, neg_inst, neg_dead, neg_dept, neg_time).
 
 VARIABLE LABELS
-  dec_total 'Total Number of Decision Areas Influenced (0-6)'
+  dec_total 'Total Number of Decision Areas Influenced (0-5)'
   neg_total 'Total Number of Negative Outcomes Experienced (0-5)'.
 
 EXECUTE.

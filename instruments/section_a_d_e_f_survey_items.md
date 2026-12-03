@@ -53,11 +53,10 @@
 | :--- | :--- | :--- | :--- |
 | `E1_1` | `dec_reg` | Course registration / course load selection | `0` = Not selected, `1` = Selected |
 | `E1_2` | `dec_drop` | Dropping or adding a course | `0` = Not selected, `1` = Selected |
-| `E1_3` | `dec_inst` | Choosing an instructor or preferred class | `0` = Not selected, `1` = Selected |
+| `E1_3` | `dec_inst` | Choosing an instructor when adding a course (ADD) | `0` = Not selected, `1` = Selected |
 | `E1_4` | `dec_dept` | Department preference / Freshman placement ranking | `0` = Not selected, `1` = Selected |
-| `E1_5` | `dec_sect` | Section assignment or section transfer | `0` = Not selected, `1` = Selected |
-| `E1_6` | `dec_mat` | Choosing study materials (past exams, handouts, reference books) | `0` = Not selected, `1` = Selected |
-| `E1_7` | `dec_none` | None of the above | `0` = Not selected, `1` = Selected |
+| `E1_5` | `dec_mat` | Choosing study materials (past exams, handouts, reference books) | `0` = Not selected, `1` = Selected |
+| `E1_6` | `dec_none` | None of the above | `0` = Not selected, `1` = Selected |
 
 ### E2. Degree of Influence per Decision Area
 
@@ -69,10 +68,9 @@
 | :--- | :--- | :--- |
 | `E2_1` | `inf_reg` | Course registration / course load selection |
 | `E2_2` | `inf_drop` | Dropping or adding a course |
-| `E2_3` | `inf_inst` | Instructor choice |
+| `E2_3` | `inf_inst` | Instructor choice when adding a course (ADD) |
 | `E2_4` | `inf_dept` | Department preference (Freshman placement) |
-| `E2_5` | `inf_sect` | Section assignment |
-| `E2_6` | `inf_mat` | Study materials selection |
+| `E2_5` | `inf_mat` | Study materials selection |
 
 ---
 
