@@ -175,10 +175,17 @@ def analyze_pilot(csv_path: Path) -> None:
 
 
 def main() -> None:
+    default_csv = Path(__file__).resolve().parent.parent / "pilot-study" / "pilot_responses.csv"
     parser = argparse.ArgumentParser(
         description="Compute indicative Cronbach's alpha on pilot survey responses."
     )
-    parser.add_argument("csv_path", type=Path, help="Path to Google Forms pilot CSV export")
+    parser.add_argument(
+        "csv_path",
+        nargs="?",
+        type=Path,
+        default=default_csv,
+        help="Path to Google Forms pilot CSV export (default: pilot-study/pilot_responses.csv)",
+    )
     args = parser.parse_args()
     analyze_pilot(args.csv_path)
 
