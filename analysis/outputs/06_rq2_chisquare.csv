@@ -1,0 +1,15 @@
+Outcome,Grouping,Chi2,df,p_value,Cells_Expected_Lt5
+Course Registration Influenced (>=3),Year Group,5.684,2,0.0583,0
+Course Registration Influenced (>=3),College Group,5.06,2,0.0797,0
+Add/Drop Influenced (>=3),Year Group,15.212,2,0.0005,0
+Add/Drop Influenced (>=3),College Group,14.69,2,0.0006,0
+Instructor Choice (ADD) Influenced (>=3),Year Group,19.654,2,0.0001,0
+Instructor Choice (ADD) Influenced (>=3),College Group,13.774,2,0.001,0
+Department Preference Influenced (>=3),Year Group,15.713,2,0.0004,0
+Department Preference Influenced (>=3),College Group,9.258,2,0.0098,0
+Study Materials Influenced (>=3),Year Group,0.217,2,0.897,0
+Study Materials Influenced (>=3),College Group,1.077,2,0.5837,0
+Any Negative Outcome,Year Group,0.692,2,0.7077,0
+Any Negative Outcome,College Group,0.337,2,0.8448,0
+Wasted Time on Outdated Materials,Year Group,0.229,2,0.892,1
+Wasted Time on Outdated Materials,College Group,0.044,2,0.9782,0
