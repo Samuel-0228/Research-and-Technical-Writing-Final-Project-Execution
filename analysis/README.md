@@ -40,7 +40,7 @@ The analytical procedure is designed to answer the two core research questions:
 
 ---
 
-## How to Execute the Analysis
+## How to Prepare Data and Execute the Analysis
 
 From the repository root:
 
@@ -51,8 +51,11 @@ source venv/bin/activate # or create one: python3 -m venv venv && source venv/bi
 # 2. Install requirements
 pip install -r analysis/requirements.txt
 
-# 3. Run the automated analysis
+# 3. Clean the frozen raw export (raw data remains unchanged)
+python data/clean_survey_data.py data/raw/final-survey-responses.csv
+
+# 4. Run the automated analysis
 python analysis/analysis_pipeline.py
 ```
 
-All results, statistical tables, and high-resolution figures are automatically written to `analysis/outputs/`.
+The cleaning step reports consented, complete cases and quota summaries, then writes the analysis-ready dataset to `data/processed/cleaned_survey_data.csv`. The analysis step reads that file and writes statistical tables and figures to `analysis/outputs/`. Review scale reliability before interpreting composite-score models. In the current export, the reliance items have negative internal consistency, so reliance-composite regression results must not be presented as validated confirmatory findings without further review.

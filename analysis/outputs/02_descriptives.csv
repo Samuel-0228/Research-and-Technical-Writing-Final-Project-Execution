@@ -1,0 +1,8 @@
+Variable,Label,N,Mean,SD,Median,IQR,Min,Max
+trust_snr_mean,Trust in Seniors (1-5),116,3.572,0.946,4.0,1.333,1.333,5.0
+trust_frn_mean,Trust in Friends (1-5),116,3.767,0.813,4.0,1.333,1.333,5.0
+trust_ano_mean,Trust in Anonymous Posters (1-5),116,2.586,0.6,2.667,0.75,1.333,4.333
+qual_mean,Perceived Advice Quality & Credibility (1-5),116,3.336,0.616,3.333,0.833,1.833,4.667
+rely_mean,Reliance 4-Item Composite (1-5),116,3.006,0.353,3.0,0.5,1.75,4.0
+rely_3item_mean,Reliance 3-Item Composite (1-5),116,2.842,0.49,3.0,0.333,1.667,4.0
+rely_2,"Official Source Verification (rely_2, 1-5)",116,2.5,1.123,2.0,1.0,1.0,5.0

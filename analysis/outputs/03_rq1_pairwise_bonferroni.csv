@@ -1,0 +1,4 @@
+Contrast,A,B,Paired,Parametric,T,dof,alternative,p_unc,p_corr,p_adjust,BF10,hedges
+Source,Anonymous Posters,Close Friends,True,True,-10.872783388639823,115.0,two-sided,2.2830526349163414e-19,6.849157904749024e-19,bonf,2.25e+16,-1.6469293653300623
+Source,Anonymous Posters,Senior Students,True,True,-9.184693206247653,115.0,two-sided,2.0586985394422382e-15,6.176095618326715e-15,bonf,3.112e+12,-1.2403440308506
+Source,Close Friends,Senior Students,True,True,2.891939210410908,115.0,two-sided,0.0045796756319747955,0.013739026895924386,bonf,5.326,0.2208376062797774

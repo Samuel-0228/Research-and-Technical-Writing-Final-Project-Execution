@@ -1,0 +1,12 @@
+Category,Item,Valid_N,Count_or_ModHigh,Percent,Mean,SD
+Decision Influence (1-5),Course Registration / Load,115,61,53.0,2.55,1.33
+Decision Influence (1-5),Dropping or Adding a Course,113,40,35.4,2.13,1.11
+Decision Influence (1-5),Instructor Choice (ADD),112,46,41.1,2.36,1.31
+Decision Influence (1-5),Department Preference (Placement),109,38,34.9,2.26,1.44
+Decision Influence (1-5),Study Materials Selection,110,82,74.5,3.31,1.36
+Negative Outcome,Registered/dropped wrong course,116,28,24.1,,
+Negative Outcome,Missed official deadline,116,16,13.8,,
+Negative Outcome,Poor department preference,116,16,13.8,,
+Negative Outcome,Wasted time on wrong/outdated materials,116,27,23.3,,
+Negative Outcome,No negative outcomes experienced,116,49,42.2,,
+Negative Outcome,Experienced at least 1 negative outcome,116,73,62.9,,

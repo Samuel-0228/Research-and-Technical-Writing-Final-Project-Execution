@@ -4,9 +4,9 @@ Survey Data Cleaning, Recoding & De-identification Script.
 Reads a raw Google Forms CSV export (e.g., from data/raw/), filters to
 consented respondents, maps Likert text labels to numeric codes (1-5) per
 analysis/spss_coding_sheet.md, reverse-codes rely_2, computes composite scale
-means, scrubs accidental PII (emails, @handles, AAU IDs) from open-ended
-responses, prints a year/department quota summary, and optionally writes the
-cleaned CSV to data/processed/.
+means, preserves optional E2 influence ratings, scrubs accidental PII (emails,
+@handles, AAU IDs) from open-ended responses, prints a year/department quota
+summary, and optionally writes the cleaned CSV to data/processed/.
 
 Usage:
     python3 data/clean_survey_data.py data/raw/survey_export.csv
@@ -71,7 +71,11 @@ HEADER_PATTERNS: dict[str, str] = {
     "rely_2": "check official AAU sources",
     "rely_3": "how much do you act directly on advice from Telegram peer groups",
     "rely_4": "prefer Telegram peer advice over official university guidance",
-    "dec_list": "academic decisions have been influenced",
+    "inf_reg": "course registration",
+    "inf_drop": "dropping or adding a course",
+    "inf_inst": "instructor choice",
+    "inf_dept": "department preference",
+    "inf_mat": "study materials selection",
     "neg_list": "experienced any of the following problems",
     "oe_wrong_advice": "Describe a time peer advice turned out wrong",
     "oe_afterwards": "What did you do afterwards",
@@ -83,6 +87,20 @@ LIKERT_VARS = [
     "trust_ano_1", "trust_ano_2", "trust_ano_3",
     "qual_1", "qual_2", "qual_3", "qual_4", "qual_5", "qual_6",
     "rely_1", "rely_2", "rely_3", "rely_4",
+]
+
+INFLUENCE_VARS = ["inf_reg", "inf_drop", "inf_inst", "inf_dept", "inf_mat"]
+
+REQUIRED_VARS = [
+    "consent",
+    "year_study",
+    "department",
+    "tg_groups",
+    *LIKERT_VARS,
+    *INFLUENCE_VARS,
+    "neg_list",
+    "oe_wrong_advice",
+    "oe_afterwards",
 ]
 
 PII_PATTERNS = [
@@ -137,6 +155,12 @@ def clean_dataset(input_csv: Path, output_csv: Path | None, summary_only: bool) 
         if not reader.fieldnames:
             raise ValueError("Input CSV has no header row.")
         col_map = resolve_headers(reader.fieldnames)
+        missing_vars = sorted(set(REQUIRED_VARS) - set(col_map))
+        if missing_vars:
+            raise ValueError(
+                "Input CSV is missing required survey columns for: "
+                + ", ".join(missing_vars)
+            )
         raw_rows = list(reader)
 
     cleaned_rows: list[dict[str, object]] = []
@@ -147,7 +171,7 @@ def clean_dataset(input_csv: Path, output_csv: Path | None, summary_only: bool) 
 
     for idx, row in enumerate(raw_rows, start=1):
         consent_raw = row.get(col_map.get("consent", ""), "").strip().lower()
-        if consent_raw and not (consent_raw.startswith("yes") or consent_raw == "1"):
+        if not (consent_raw.startswith("yes") or consent_raw == "1"):
             rejected_consent += 1
             continue
 
@@ -193,7 +217,10 @@ def clean_dataset(input_csv: Path, output_csv: Path | None, summary_only: bool) 
             "trust_ano_mean": trust_ano_mean,
             "qual_mean": qual_mean,
             "rely_mean": rely_mean,
-            "dec_list": row.get(col_map.get("dec_list", ""), "").strip(),
+            **{
+                var: parse_likert(row.get(col_map[var], ""))
+                for var in INFLUENCE_VARS
+            },
             "neg_list": row.get(col_map.get("neg_list", ""), "").strip(),
             "oe_wrong_advice": scrub_pii(row.get(col_map.get("oe_wrong_advice", ""), "")),
             "oe_afterwards": scrub_pii(row.get(col_map.get("oe_afterwards", ""), "")),
