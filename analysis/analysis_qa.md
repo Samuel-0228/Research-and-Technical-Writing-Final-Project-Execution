@@ -1,6 +1,6 @@
 # Analysis QA and Technical Review
 
-**Review date:** December 9, 2026  
+**Review date:** December 10, 2026
 **Frozen export:** `data/raw/final-survey-responses.csv`  
 **Analysis input:** `data/processed/cleaned_survey_data.csv`
 
@@ -38,7 +38,7 @@ The repeated-measures comparison indicates differences among sources, Greenhouse
 
 - Trust in anonymous posters has low internal consistency (**α = .477**); conclusions based on its three-item mean should be qualified.
 - Both reliance composites have **negative Cronbach’s alpha**: α = −1.525 for the four-item score and α = −.583 for the three-item score. The reverse-coded official-source-check item is negatively correlated with the three-item score (**r = −.434**), and the three included reliance items also show inconsistent inter-item relationships.
-- The pipeline computes an OLS model using the three-item reliance mean (R² = .272, adjusted R² = .232, **F**(6, 109) = 6.77, *p* < .001). Because the outcome scale is not internally consistent, these estimates are **exploratory only** and should not be presented as validated confirmatory evidence that trust predicts reliance. Do not silently drop, reverse, or reweight items after seeing the results. The group should inspect the wording and response mapping and agree on a defensible analysis before making an RQ1 reliance claim.
+- **Reliance outcome limitation:** The four-item and three-item reliance composites had negative internal consistency (α = −1.525 and α = −.583, respectively). Accordingly, the OLS model using the three-item mean (R² = .272, adjusted R² = .232, **F**(6, 109) = 6.77, *p* < .001) is treated as exploratory and does not establish a reliable trust–reliance relationship. The RQ1 reliance finding is inconclusive with this measure. Item scoring was not modified after inspecting the results.
 - Basic residual diagnostics did not flag strong non-normality or heteroscedasticity (Shapiro–Wilk *p* = .179; Breusch–Pagan *p* = .269). The largest Cook’s distance was .145, above the 4/N screening value (.034); review influence before interpreting the exploratory model. Passing these diagnostics does not remedy the unreliable outcome measure.
 - Very small p-values are displayed as *p* < .001 in the Markdown summary; they are not zero.
 
@@ -54,4 +54,4 @@ The repeated-measures comparison indicates differences among sources, Greenhouse
 
 - The sample is Telegram-recruited and non-probability-based; findings should not be generalized to all AAU undergraduates or framed causally.
 - The year-of-study counts are 23, 34, 39, 15, and 5 for years 1 through 5+. First-year respondents are **19.8%** of the sample, slightly below the tracker’s 20% soft-quota marker.
-- Samuel Yeshambel’s reproducibility and technical QA work is complete for this run. Before report submission, Temesgen should reconcile the final response tracker with the validated dataset; Yabtsega should finish open-ended coding and the independent coding check; and the group should decide how to handle the unreliable RQ1 reliance measure.
+- The final response tracker and open-ended coding summary have been reconciled with the validated dataset. Before publishing respondent-level text or quotations, manually review open-ended answers for names and other identifying details; automated redaction only catches AAU ID, email, and @handle patterns.

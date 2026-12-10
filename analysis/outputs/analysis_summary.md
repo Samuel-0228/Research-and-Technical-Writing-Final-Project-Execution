@@ -11,7 +11,7 @@
 | Reliance (3-item, excl. rely_2_rev)                            |       3 | 116 |           -0.583 |      -1.157 |       -0.143 |
 | Diagnostic: rely_2_rev vs 3-item Reliance (r=-0.434, p=0.0000) |       1 | 116 |          nan     |     nan     |      nan     |
 
-> **Measurement caution:** The reliance composites have negative Cronbach's alpha, and trust in anonymous posters has low internal consistency (α = .477). The reliance-composite regression below is exploratory and should not be treated as a validated confirmatory result without review of the items and scoring.
+> **Measurement limitation:** The reliance composites have negative Cronbach's alpha, and trust in anonymous posters has low internal consistency (α = .477). The three-item reliance regression is treated as exploratory and does not establish a reliable trust–reliance relationship; the RQ1 reliance finding is inconclusive with this measure.
 
 ## 2. Descriptive Statistics
 | Variable        | Label                                        |   N |   Mean |    SD |   Median |   IQR |   Min |   Max |
