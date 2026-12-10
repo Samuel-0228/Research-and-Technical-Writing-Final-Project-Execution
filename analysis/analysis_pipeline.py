@@ -485,7 +485,7 @@ def write_markdown_summary(
         "## 1. Scale Reliability (Cronbach's Alpha)",
         rel.to_markdown(index=False),
         "",
-        "> **Measurement caution:** The reliance composites have negative Cronbach's alpha, and trust in anonymous posters has low internal consistency (α = .477). The reliance-composite regression below is exploratory and should not be treated as a validated confirmatory result without review of the items and scoring.",
+        "> **Measurement limitation:** The reliance composites have negative Cronbach's alpha, and trust in anonymous posters has low internal consistency (α = .477). The three-item reliance regression is treated as exploratory and does not establish a reliable trust–reliance relationship; the RQ1 reliance finding is inconclusive with this measure.",
         "",
         "## 2. Descriptive Statistics",
         desc.to_markdown(index=False),
