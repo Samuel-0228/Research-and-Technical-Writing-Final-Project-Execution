@@ -87,7 +87,7 @@ The pilot findings led to documented changes in Section E before main collection
 1. The “Section assignment or section transfer” decision and influence items were removed because pilot respondents considered them generally not applicable to regular AAU course enrollment.
 2. The instructor-choice wording was clarified to specify “Choosing an instructor when adding a course (ADD),” reflecting pilot feedback that regular students usually receive a section assignment rather than choosing an instructor.
 
-The pilot README also records clarification of anonymous posters to include pseudonymous usernames or hidden-author channels, relevance to freshman department placement, and standardization of 5-point anchors. Small-sample pilot reliability estimates were indicative only. They included low or moderate trust and quality consistency and a negative reliance estimate with the reverse-coded official-source item. The final instrument was therefore retained with the documented revisions and was re-assessed on the main sample.
+The pilot README also records clarification of anonymous posters to include pseudonymous usernames or hidden-author channels, relevance to freshman department placement, and standardization of 5-point anchors. Small-sample pilot reliability estimates were indicative only. They included low or moderate trust and quality consistency and a low pilot reliance alpha (alpha = .048) after correction of the reversed response anchors. The final instrument was therefore retained with the documented revisions and was re-assessed on the main sample.
 
 ### 4.6 Data Analysis Plan
 
