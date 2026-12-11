@@ -5,7 +5,7 @@
 **Advisor:** Dr. Ermias Abebe 
 **Submission Due Date:** December 13, 2026 
 **Repository Deadline:** November 25, 2026 
-**GitHub Repository URL:** [https://github.com/Samuel-0228/Research-and-Technical-Writing-Final-Project-Execution](https://github.com/Samuel-0228/Research-and-Technical-Writing-Final-Project-Execution) 
+
 
 ---
 
