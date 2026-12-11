@@ -4,7 +4,7 @@ Survey Data Cleaning, Recoding & De-identification Script.
 Reads a raw Google Forms CSV export (e.g., from data/raw/), filters to
 consented respondents, maps Likert text labels to numeric codes (1-5) per
 analysis/spss_coding_sheet.md, reverse-codes rely_2, computes composite scale
-means, preserves optional E2 influence ratings, scrubs accidental PII (emails,
+means, reverses Q20/Q21 for their reversed presented anchors, preserves optional E2 influence ratings, scrubs accidental PII (emails,
 @handles, AAU IDs) from open-ended responses, prints a year/department quota
 summary, and optionally writes the cleaned CSV to data/processed/.
 
@@ -197,12 +197,19 @@ def clean_dataset(input_csv: Path, output_csv: Path | None, summary_only: bool) 
         year_counts[year_val] += 1
         dept_counts[dept_val] += 1
 
+        # Q20 and Q21 were presented with 1=Always and 5=Never.
+        # Reverse both raw responses so the coded variables follow the
+        # intended 1=Never, 5=Always anchors before any composite is built.
+        scores["rely_1"] = 6 - scores["rely_1"]
+        scores["rely_2"] = 6 - scores["rely_2"]
+
         rely_2_rev = 6 - scores["rely_2"]
         trust_snr_mean = round(statistics.mean([scores["trust_snr_1"], scores["trust_snr_2"], scores["trust_snr_3"]]), 3)
         trust_frn_mean = round(statistics.mean([scores["trust_frn_1"], scores["trust_frn_2"], scores["trust_frn_3"]]), 3)
         trust_ano_mean = round(statistics.mean([scores["trust_ano_1"], scores["trust_ano_2"], scores["trust_ano_3"]]), 3)
         qual_mean = round(statistics.mean([scores[f"qual_{i}"] for i in range(1, 7)]), 3)
         rely_mean = round(statistics.mean([scores["rely_1"], rely_2_rev, scores["rely_3"], scores["rely_4"]]), 3)
+        rely_3item_mean = round(statistics.mean([scores["rely_1"], scores["rely_3"], scores["rely_4"]]), 3)
 
         out_row: dict[str, object] = {
             "resp_id": len(cleaned_rows) + 1,
@@ -217,6 +224,7 @@ def clean_dataset(input_csv: Path, output_csv: Path | None, summary_only: bool) 
             "trust_ano_mean": trust_ano_mean,
             "qual_mean": qual_mean,
             "rely_mean": rely_mean,
+            "rely_3item_mean": rely_3item_mean,
             **{
                 var: parse_likert(row.get(col_map[var], ""))
                 for var in INFLUENCE_VARS

@@ -1,17 +1,17 @@
 # Statistical Analysis Summary (N = 116)
 
 ## 1. Scale Reliability (Cronbach's Alpha)
-| Scale                                                          |   Items |   N |   Cronbach_Alpha |   CI_95_Low |   CI_95_High |
-|:---------------------------------------------------------------|--------:|----:|-----------------:|------------:|-------------:|
-| Trust in Seniors                                               |       3 | 116 |            0.839 |       0.781 |        0.884 |
-| Trust in Friends                                               |       3 | 116 |            0.76  |       0.674 |        0.827 |
-| Trust in Anonymous Posters                                     |       3 | 116 |            0.477 |       0.288 |        0.623 |
-| Advice Quality & Credibility                                   |       6 | 116 |            0.755 |       0.679 |        0.818 |
-| Reliance (4-item, with rely_2_rev)                             |       4 | 116 |           -1.525 |      -2.369 |       -0.85  |
-| Reliance (3-item, excl. rely_2_rev)                            |       3 | 116 |           -0.583 |      -1.157 |       -0.143 |
-| Diagnostic: rely_2_rev vs 3-item Reliance (r=-0.434, p=0.0000) |       1 | 116 |          nan     |     nan     |      nan     |
+| Scale                                                         |   Items |   N |   Cronbach_Alpha |   CI_95_Low |   CI_95_High |
+|:--------------------------------------------------------------|--------:|----:|-----------------:|------------:|-------------:|
+| Trust in Seniors                                              |       3 | 116 |            0.839 |       0.781 |        0.884 |
+| Trust in Friends                                              |       3 | 116 |            0.76  |       0.674 |        0.827 |
+| Trust in Anonymous Posters                                    |       3 | 116 |            0.477 |       0.288 |        0.623 |
+| Advice Quality & Credibility                                  |       6 | 116 |            0.755 |       0.679 |        0.818 |
+| Reliance (4-item, with rely_2_rev)                            |       4 | 116 |            0.364 |       0.151 |        0.534 |
+| Reliance (3-item, excl. rely_2_rev)                           |       3 | 116 |            0.435 |       0.23  |        0.592 |
+| Diagnostic: rely_2_rev vs 3-item Reliance (r=0.081, p=0.3879) |       1 | 116 |          nan     |     nan     |      nan     |
 
-> **Measurement limitation:** The reliance composites have negative Cronbach's alpha, and trust in anonymous posters has low internal consistency (α = .477). The three-item reliance regression is treated as exploratory and does not establish a reliable trust–reliance relationship; the RQ1 reliance finding is inconclusive with this measure.
+> **Measurement limitation:** After correcting Q20 and Q21 for their reversed presented anchors, the reliance composites remain below acceptable internal consistency (4-item α = .364; 3-item α = .435). Trust in anonymous posters is also low (α = .477). Reliance regression results are therefore exploratory and should not establish a reliable trust–reliance relationship.
 
 ## 2. Descriptive Statistics
 | Variable        | Label                                        |   N |   Mean |    SD |   Median |   IQR |   Min |   Max |
@@ -20,9 +20,9 @@
 | trust_frn_mean  | Trust in Friends (1-5)                       | 116 |  3.767 | 0.813 |    4     | 1.333 | 1.333 | 5     |
 | trust_ano_mean  | Trust in Anonymous Posters (1-5)             | 116 |  2.586 | 0.6   |    2.667 | 0.75  | 1.333 | 4.333 |
 | qual_mean       | Perceived Advice Quality & Credibility (1-5) | 116 |  3.336 | 0.616 |    3.333 | 0.833 | 1.833 | 4.667 |
-| rely_mean       | Reliance 4-Item Composite (1-5)              | 116 |  3.006 | 0.353 |    3     | 0.5   | 1.75  | 4     |
-| rely_3item_mean | Reliance 3-Item Composite (1-5)              | 116 |  2.842 | 0.49  |    3     | 0.333 | 1.667 | 4     |
-| rely_2          | Official Source Verification (rely_2, 1-5)   | 116 |  2.5   | 1.123 |    2     | 1     | 1     | 5     |
+| rely_mean       | Reliance 4-Item Composite (1-5)              | 116 |  2.752 | 0.606 |    2.75  | 0.625 | 1.5   | 4.25  |
+| rely_3item_mean | Reliance 3-Item Composite (1-5)              | 116 |  2.836 | 0.686 |    2.833 | 1     | 1.667 | 4.333 |
+| rely_2          | Official Source Verification (rely_2, 1-5)   | 116 |  3.5   | 1.123 |    4     | 1     | 1     | 5     |
 
 ## 3. RQ1: Repeated-Measures Trust Comparison
 ### Repeated-Measures ANOVA
@@ -46,18 +46,18 @@
 | Source     | Close Friends     | Senior Students | True     | True         |   2.8919 |   115 | two-sided     | 0.005   | 0.014    | bonf       | 5.326     |   0.2208 |
 
 ## 4. RQ1: Multiple Linear Regression (Predicting 3-Item Reliance)
-- **Model Fit (3-item Reliance):** $N = 116$, $R^2 = 0.2716$, Adj. $R^2 = 0.2315$, $F = 6.774$, $p < .001$
-- **Sensitivity Check (4-item Reliance incl. `rely_2_rev`):** $R^2 = 0.0625$, $p = 0.306$
+- **Model Fit (3-item Reliance):** $N = 116$, $R^2 = 0.2492$, Adj. $R^2 = 0.2079$, $F = 6.031$, $p < .001$
+- **Sensitivity Check (4-item Reliance incl. `rely_2_rev`):** $R^2 = 0.1802$, $p = 0.001$
 
 | Predictor      |       B |     SE |   Beta_Std |      t | p_value   |     VIF |
 |:---------------|--------:|-------:|-----------:|-------:|:----------|--------:|
-| const          |  3.1854 | 0.3354 |   nan      |  9.497 | < .001    | nan     |
-| trust_snr_mean | -0.1867 | 0.0722 |    -0.36   | -2.586 | 0.011     |   2.901 |
-| trust_frn_mean |  0.0425 | 0.0748 |     0.0704 |  0.568 | 0.572     |   2.304 |
-| trust_ano_mean |  0.2081 | 0.0752 |     0.2549 |  2.767 | 0.007     |   1.269 |
-| qual_mean      | -0.04   | 0.1013 |    -0.0502 | -0.395 | 0.694     |   2.42  |
-| year_num       | -0.0906 | 0.0422 |    -0.2001 | -2.147 | 0.034     |   1.299 |
-| is_stem        | -0.0277 | 0.0874 |    -0.0282 | -0.316 | 0.752     |   1.191 |
+| const          |  2.0568 | 0.4763 |   nan      |  4.318 | < .001    | nan     |
+| trust_snr_mean |  0.3642 | 0.1025 |     0.5021 |  3.552 | < .001    |   2.901 |
+| trust_frn_mean | -0.0125 | 0.1063 |    -0.0148 | -0.117 | 0.907     |   2.304 |
+| trust_ano_mean |  0.0062 | 0.1068 |     0.0055 |  0.058 | 0.954     |   1.269 |
+| qual_mean      | -0.0266 | 0.1438 |    -0.0239 | -0.185 | 0.854     |   2.42  |
+| year_num       | -0.1475 | 0.0599 |    -0.2329 | -2.462 | 0.015     |   1.299 |
+| is_stem        | -0.0641 | 0.1242 |    -0.0468 | -0.517 | 0.607     |   1.191 |
 
 ## 5. RQ2: Decisions Affected & Negative Outcomes
 | Category                 | Item                                    |   Valid_N |   Count_or_ModHigh |   Percent |   Mean |     SD |

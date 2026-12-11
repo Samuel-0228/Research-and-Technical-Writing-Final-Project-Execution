@@ -123,16 +123,22 @@
 Run the following SPSS syntax after cleaning (`consent = 1` and valid cases retained) and declaring missing values (`MISSING VALUES ALL (-99, 99).` for `inf_*`, and `-99` for all Likert items):
 
 ```spss
-* 1. Reverse-code rely_2 so higher = greater unverified reliance.
+* 1. Correct Q20/Q21 because both were presented with 1=Always and 5=Never.
+* The intended scoring is 1=Never and 5=Always.
+COMPUTE rely_1 = 6 - rely_1.
+COMPUTE rely_2 = 6 - rely_2.
+
+* 2. Reverse-code corrected rely_2 so higher = greater unverified reliance.
 COMPUTE rely_2_rev = 6 - rely_2.
 VARIABLE LABELS rely_2_rev 'Reliance: Do not check official sources first (Reversed)'.
 
-* 2. Compute composite scale means (Scale measurement level).
+* 3. Compute composite scale means (Scale measurement level).
 COMPUTE trust_snr_mean = MEAN(trust_snr_1, trust_snr_2, trust_snr_3).
 COMPUTE trust_frn_mean = MEAN(trust_frn_1, trust_frn_2, trust_frn_3).
 COMPUTE trust_ano_mean = MEAN(trust_ano_1, trust_ano_2, trust_ano_3).
 COMPUTE qual_mean      = MEAN(qual_1, qual_2, qual_3, qual_4, qual_5, qual_6).
 COMPUTE rely_mean      = MEAN(rely_1, rely_2_rev, rely_3, rely_4).
+COMPUTE rely_3item_mean = MEAN(rely_1, rely_3, rely_4).
 
 VARIABLE LABELS
   trust_snr_mean 'Composite Trust in Senior Students (Mean)'

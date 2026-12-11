@@ -3,6 +3,6 @@ Trust in Seniors,3,116,0.839,0.781,0.884
 Trust in Friends,3,116,0.76,0.674,0.827
 Trust in Anonymous Posters,3,116,0.477,0.288,0.623
 Advice Quality & Credibility,6,116,0.755,0.679,0.818
-"Reliance (4-item, with rely_2_rev)",4,116,-1.525,-2.369,-0.85
-"Reliance (3-item, excl. rely_2_rev)",3,116,-0.583,-1.157,-0.143
-"Diagnostic: rely_2_rev vs 3-item Reliance (r=-0.434, p=0.0000)",1,116,,,
+"Reliance (4-item, with rely_2_rev)",4,116,0.364,0.151,0.534
+"Reliance (3-item, excl. rely_2_rev)",3,116,0.435,0.23,0.592
+"Diagnostic: rely_2_rev vs 3-item Reliance (r=0.081, p=0.3879)",1,116,,,

@@ -157,8 +157,13 @@ def analyze_pilot(csv_path: Path) -> None:
                 if val is None or val < 1 or val > 5:
                     valid = False
                     break
-                if item == "rely_2_rev":
+                if item == "rely_1":
                     val = 6.0 - val
+                if item == "rely_2_rev":
+                    # Q21 was presented in the wrong orientation.
+                    # Corrected Q21 is 6 - raw; the 4-item unverified-reliance
+                    # score reverses it again, so the final value is raw.
+                    pass
                 vals.append(val)
             if valid:
                 matrix.append(vals)
