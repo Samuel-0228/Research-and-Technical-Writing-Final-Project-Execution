@@ -15,6 +15,7 @@
 ## Reason for Schedule Adjustment
 - Primary data collection was originally planned to close on December 6, with cleaning and statistical analysis scheduled for December 7–9.
 - Obtaining responses from undergraduate students across multiple colleges and academic years proved slower than anticipated, so the survey window was kept open through **December 9** to improve sample size and batch representation.
+- The final negative-outcome checklist did not include the “unsuitable or overly difficult instructor” option because the team determined that the item was irrelevant to the final survey scope.
 - At the time of closure on December 9, the survey reached **116 raw responses** (`data/raw/final-survey-responses.csv`). To keep the final December 13 deadline intact, the team agreed to freeze collection at 116 responses and compress the remaining phases as follows:
   - **December 9–10:** Data cleaning, de-identification, Cronbach's $\alpha$ reliability checks, quantitative analysis (RQ1 & RQ2), and qualitative thematic coding.
   - **December 11–12:** Full report drafting, internal peer review, APA 7 formatting, presentation slides, 1-page Contribution Statement, and AI Usage Declaration.
