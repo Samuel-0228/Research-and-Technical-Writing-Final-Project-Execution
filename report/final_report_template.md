@@ -66,7 +66,7 @@ The questionnaire contained consent and demographic items followed by five subst
 - **Section C:** Perceived advice quality and source credibility. Six Likert items measured accuracy, relevance, timeliness, completeness, source credibility, and verifiability, using the same 5-point strongly-disagree-to-strongly-agree scale. These items drew on the Information Adoption Model and online credibility heuristics (Sussman & Siegal, 2003; Metzger & Flanagin, 2013).
 - **Section D:** Reliance on Telegram academic advice. Items assessed frequency of following advice, checking official sources, acting directly on Telegram advice, and preferring Telegram advice over official guidance. Two items used Never-to-Always response options and two used Not-at-all-to-Completely options, all coded from 1 to 5. The official-source-check item was reverse-coded as `rely_2_rev = 6 - rely_2` so that higher scores would represent greater unverified reliance.
 - **Section E:** Academic decisions affected. Section E1 was a multiple-choice checklist asking respondents to select each academic decision that Telegram advice had influenced: course registration or course load, dropping or adding a course, instructor choice when adding a course, department or freshman placement preference, study-material selection, or none. Section E2 separately asked respondents to rate the degree of influence for each applicable decision area on a 1–5 scale from “Not at all influenced” to “Very strongly influenced,” with “Not applicable” treated as 99. The final raw export contains the E2 influence ratings but not the separate E1 checklist, so the report does not use E1 selection frequencies.
-- **Section F:** Negative outcomes and open-ended incident capture. The final outcome checklist covered wrong course choices, missed deadlines, poor department or placement choices, and wasted time on outdated or irrelevant materials. An unsuitable-instructor outcome was omitted from the final survey because the team determined that it was irrelevant to the study context. Two optional prompts asked respondents to describe incorrect peer advice and actions taken afterwards. Open-ended text was intended to supplement, not replace, the quantitative RQ2 results.
+- **Section F:** Negative outcomes and open-ended incident capture. The final outcome export used for analysis includes wrong course choices, missed deadlines, poor department or placement choices, and wasted time on outdated or irrelevant materials. Although the instrument lists an unsuitable-instructor outcome, that option is absent from the final export and is not analyzed. Two optional prompts asked respondents to describe incorrect peer advice and actions taken afterwards. Open-ended text was intended to supplement, not replace, the quantitative RQ2 results.
 
 Demographic and checklist items used categorical or binary coding. The trust, quality, reliance, and influence items used five-point ordinal scales.
 
@@ -123,11 +123,15 @@ The repeated-measures comparison indicates differences among sources, Greenhouse
 
 ### 5.3 RQ2: Decisions and Reported Outcomes
 
-[PLACEHOLDER — Add verified frequency tables and chi-square results from the final outputs.]
+Influence ratings of 3 or higher (moderate to very strong influence) varied by decision area. Study materials had the highest share of such ratings (82/110, 74.5%), followed by course registration or load selection (61/115, 53.0%), instructor choice when adding a course (46/112, 41.1%), dropping or adding a course (40/113, 35.4%), and department preference (38/109, 34.9%). Denominators are the valid ratings for each item and differ because of item-level missing or not-applicable responses.
 
-The open-ended responses were coded separately for F2 and F3. For F2, 105 nonblank responses were analyzed. Administrative or deadline information described as outdated or inaccurate was the largest substantive theme (23 responses, 21.9%), followed by wrong, outdated, or irrelevant study materials (17, 16.2%), flawed department placement or stream advice (6, 5.7%), misleading course or instructor evaluations (1, 1.0%), and rumors, jokes, or unverified anonymous claims (1, 1.0%). A total of 57 responses (54.3%) were coded as no incident or unclassifiable. For F3, 73 nonblank responses were analyzed. The most common actions were seeking official university verification or remediation (19, 26.0%) and adopting cross-checking or verification habits (16, 21.9%). Remaining substantive actions were rare, while 33 responses (45.2%) were no action or unclassifiable. Code 99 should not be interpreted as a substantive theme.
+Among 116 valid responses, 28 (24.1%) reported registering for or dropping the wrong course, 16 (13.8%) missing an official deadline, 16 (13.8%) a poor department preference or placement choice, and 27 (23.3%) wasting time on outdated or irrelevant materials. In total, 73 respondents (62.9%) reported at least one of these outcomes. The final outcome export does not include the instructor-related negative-outcome option listed in the instrument, so no instructor-outcome estimate is reported.
 
-The coding captures self-reported examples and actions; it does not estimate prevalence in the broader AAU population. A random 22-response subset was independently coded, and all 22 final F2 and F3 codes matched the independent review after resolution of one initial disagreement.
+The two open-ended items were coded separately. Of 107 records with at least one text response, 105 had nonblank F2 responses. These included outdated or inaccurate administrative or deadline information (23, 21.9%), wrong or outdated study materials (17, 16.2%), flawed department placement advice (6, 5.7%), misleading course or instructor evaluations (1, 1.0%), and rumors, jokes, or unverified anonymous claims (1, 1.0%). The other 57 responses (54.3%) received code 99. For F3, 73 responses were nonblank: 19 (26.0%) described seeking official verification or remediation, 16 (21.9%) adopting cross-checking or verification habits, 1 (1.4%) reduced trust or disengagement, 2 (2.7%) absorbing the academic cost and adjusting plans, and 2 (2.7%) warning peers or correcting the group. The other 33 responses (45.2%) received code 99. For both items, percentages use the nonblank responses for that item as the denominator. Code 99 combines no incident/action and unclassifiable responses; it is not a substantive theme.
+
+The coding captures self-reported examples and actions; it does not estimate prevalence in the broader AAU population. A random 22 of the 107 response records (20.6%) were independently coded. One initial disagreement was resolved through discussion, and the final F2 and F3 codes agreed for all 22 records.
+
+In exploratory subgroup chi-square analyses, influence ratings for add/drop, instructor choice, and department preference were associated with both year and college group; course-registration influence was not statistically significant in either grouping. Study-material influence and reporting any negative outcome were not statistically significant by year or college. These tests are exploratory across multiple outcomes, and the available output does not document a multiple-comparison adjustment; results should therefore be interpreted cautiously as sample-specific associations. One expected cell was below five for wasted study time by year, further limiting that test's interpretation. Full test statistics are provided in Appendix A.
 
 ---
 
@@ -157,7 +161,28 @@ Sussman, S. W., & Siegal, W. S. (2003). Informational influence in organizations
 
 ### Appendix A: Additional Statistical Tables
 
-[PLACEHOLDER — Add reliability details, pairwise comparisons, regression output, and RQ2 crosstabs as required.]
+[PLACEHOLDER — Add reliability details, pairwise comparisons, and regression output as required.]
+
+**Table A1. RQ2 subgroup chi-square tests**
+
+| Outcome | Grouping | χ² (df = 2) | p | Expected cells < 5 |
+|---|---|---:|---:|---:|
+| Course registration influenced (≥3) | Year | 5.684 | .0583 | 0 |
+| Course registration influenced (≥3) | College | 5.060 | .0797 | 0 |
+| Add/drop influenced (≥3) | Year | 15.212 | .0005 | 0 |
+| Add/drop influenced (≥3) | College | 14.690 | .0006 | 0 |
+| Instructor choice influenced (≥3) | Year | 19.654 | .0001 | 0 |
+| Instructor choice influenced (≥3) | College | 13.774 | .0010 | 0 |
+| Department preference influenced (≥3) | Year | 15.713 | .0004 | 0 |
+| Department preference influenced (≥3) | College | 9.258 | .0098 | 0 |
+| Study materials influenced (≥3) | Year | 0.217 | .8970 | 0 |
+| Study materials influenced (≥3) | College | 1.077 | .5837 | 0 |
+| Any negative outcome | Year | 0.692 | .7077 | 0 |
+| Any negative outcome | College | 0.337 | .8448 | 0 |
+| Wasted time on outdated materials | Year | 0.229 | .8920 | 1 |
+| Wasted time on outdated materials | College | 0.044 | .9782 | 0 |
+
+*Note.* Tests are exploratory; no multiple-comparison adjustment is documented in the output. The wasted-time-by-year result includes one expected cell below five.
 
 ### Appendix B: Ethics Statement
 
