@@ -1,18 +1,8 @@
-# Presentation Directory
+# Presentation Files
 
-This directory contains slide deck outlines, presentation assets, and rehearsal notes for the final research project defense.
+The final presentation is a 19-slide PowerPoint: a title slide, the 15-minute presentation, a five-minute question period, and one appendix slide with exploratory subgroup results.
 
----
+- `AAU_academic_advice_final_updated.pptx`: plain white slides with editable text and tables. The trust and decision-outcome figures use the verified charts in `analysis/outputs/`.
+- `presentation_structure.md`: reader-facing text and tables for the same slide sequence. It contains no speaker notes or layout instructions.
 
-## Directory Contents
-
-- **`README.md`**: Guide for presentation preparation, technical setup, and speaker allocation.
-- **`presentation_structure.md`** *(Scheduled for Phase 5: Dec 10-13)*: Slide-by-slide outline, speaking notes, visual asset specifications, and timing guidelines.
-
----
-
-## Defense Format & Guidelines
-
-- **Duration:** 15 minutes presentation + 5 minutes Q&A with instructor and panel.
-- **Target Audience:** Course instructor (Dr. Ermias Abebe), teaching assistants, and Section 2 peers.
-- **Deliverable Formats:** PowerPoint (`.pptx`) or PDF slide deck exported from Markdown/Keynote.
+The presentation reports results for the Telegram-recruited sample of 116 respondents. It does not claim representativeness or causation. The trust-to-reliance finding is inconclusive because the reliance measure has low internal consistency.

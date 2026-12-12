@@ -12,7 +12,7 @@ Following administration of the merged Google Form to 10 AAU undergraduate pilot
 | Item / Area | Original Wording | Issue Identified in Pilot | Revision Applied |
 | :--- | :--- | :--- | :--- |
 | **Section E1 & E2** (`dec_sect` / `inf_sect`) | *"Section assignment or section transfer"* | Pilot respondents reported that regular AAU undergraduate students do not typically choose or change their section assignments, making this option irrelevant to their decision-making. | **Removed** `dec_sect` from the Section E1 decision checklist (Q24) and `inf_sect` from Section E2 influence ratings. Updated `dec_total` count range from `0–6` to `0–5`. |
-| **Section E1 & E2** (`dec_inst` / `inf_inst`) | *"Choosing an instructor or preferred class"* / *"Instructor choice"* | Pilot respondents noted that regular AAU students do not get to choose instructors for their standard section courses—they must take the instructor assigned to their section. Instructor choice only applies when a student **ADDs** a course. | **Clarified** wording to *"Choosing an instructor when adding a course (ADD)"* in Section E1 (Q24) and *"Instructor choice when adding a course (ADD)"* in Section E2. |
+| **Section E1 & E2** (`dec_inst` / `inf_inst`) | *"Choosing an instructor or preferred class"* / *"Instructor choice"* | Pilot respondents noted that regular AAU students do not get to choose instructors for their standard section courses. They must take the instructor assigned to their section. Instructor choice only applies when a student **ADDs** a course. | **Clarified** wording to *"Choosing an instructor when adding a course (ADD)"* in Section E1 (Q24) and *"Instructor choice when adding a course (ADD)"* in Section E2. |
 
 ---
 

@@ -19,10 +19,10 @@ Counts below are based on the 116 valid complete cases in the final cleaned data
 | Year of Study | Count ($n$) | Share (%) | Status |
 | :--- | :---: | :---: | :--- |
 | 1st Year (Freshman) | 23 | 19.8 | Slightly below soft target $\ge 20\%$ |
-| 2nd Year | 34 | 29.3 | — |
-| 3rd Year | 39 | 33.6 | — |
-| 4th Year | 15 | 12.9 | — |
-| 5th Year or above | 5 | 4.3 | — |
+| 2nd Year | 34 | 29.3 | N/A |
+| 3rd Year | 39 | 33.6 | N/A |
+| 4th Year | 15 | 12.9 | N/A |
+| 5th Year or above | 5 | 4.3 | N/A |
 
 ### By College / Academic Area
 

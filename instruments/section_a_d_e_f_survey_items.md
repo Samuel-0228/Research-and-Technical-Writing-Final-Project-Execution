@@ -11,7 +11,7 @@
 ### A0. Informed Consent (Mandatory Gate)
 
 > **Participant Information & Consent Statement:**  
-> You are invited to participate in an undergraduate research study conducted by Information Science students at Addis Ababa University (AAU) examining how students trust and use academic advice shared in Telegram groups. Participation is completely voluntary and anonymous—we do **not** collect your name, student ID, phone number, or email address. Your responses will be used solely for academic research and reported in aggregate. You may stop at any time before submitting.
+> You are invited to participate in an undergraduate research study conducted by Information Science students at Addis Ababa University (AAU) examining how students trust and use academic advice shared in Telegram groups. Participation is completely voluntary and anonymous. We do **not** collect your name, student ID, phone number, or email address. Your responses will be used solely for academic research and reported in aggregate. You may stop at any time before submitting.
 
 | Item ID | Variable | Question Text | Response Options |
 | :--- | :--- | :--- | :--- |
@@ -87,7 +87,7 @@
 | `F1_3` | `neg_dead` | Missed an official registration, add/drop, or academic deadline | `0` = Not selected, `1` = Selected |
 | `F1_4` | `neg_dept` | Made a poor department preference / placement choice | `0` = Not selected, `1` = Selected |
 | `F1_5` | `neg_time` | Wasted time studying outdated or irrelevant materials | `0` = Not selected, `1` = Selected |
-| `F1_6` | `neg_none` | None — I have not experienced negative outcomes from Telegram advice | `0` = Not selected, `1` = Selected |
+| `F1_6` | `neg_none` | None: I have not experienced negative outcomes from Telegram advice | `0` = Not selected, `1` = Selected |
 
 ### F2 & F3. Open-Ended Questions (Qualitative Incidents)
 

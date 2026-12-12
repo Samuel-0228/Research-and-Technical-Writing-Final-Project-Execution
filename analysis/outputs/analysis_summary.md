@@ -31,7 +31,7 @@
 | Source   |       SS |   DF |      MS |        F | p_unc   | p_GG_corr   |      ng2 |      eps |   sphericity |   W_spher | p_spher   |
 |:---------|---------:|-----:|--------:|---------:|:--------|:------------|---------:|---------:|-------------:|----------:|:----------|
 | Source   |  92.9828 |    2 | 46.4914 |  86.2452 | < .001  | < .001      |   0.2968 |   0.7942 |            0 |    0.7408 | < .001    |
-| Error    | 123.984  |  230 |  0.5391 | nan      | —       | —           | nan      | nan      |          nan |  nan      | —         |
+| Error    | 123.984  |  230 |  0.5391 | nan      |, |, | nan      | nan      |          nan |  nan      |, |
 
 ### Friedman Test (Non-Parametric Check)
 | Source   |      W |   ddof1 |       Q | p_unc   |

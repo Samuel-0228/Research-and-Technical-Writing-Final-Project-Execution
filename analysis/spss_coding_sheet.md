@@ -10,7 +10,7 @@
 
 | Variable Name | Item ID | Variable Label | Type | Measure | Value Codes | Missing |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `resp_id` | — | Anonymous Respondent ID | Numeric | Nominal | Sequential integer (`1`, `2`, ..., `N`) assigned after export | — |
+| `resp_id` | N/A | Anonymous Respondent ID | Numeric | Nominal | Sequential integer (`1`, `2`, ..., `N`) assigned after export | N/A |
 | `consent` | `A_0` | Informed consent given | Numeric | Nominal | `0` = No (excluded), `1` = Yes (included) | `-99` |
 | `year_study` | `A_1` | Current year of study at AAU | Numeric | Ordinal | `1` = 1st Year (Freshman), `2` = 2nd Year, `3` = 3rd Year, `4` = 4th Year, `5` = 5th Year or above | `-99` |
 | `department` | `A_2` | College or academic area | Numeric | Nominal | `1` = Freshman Program (Undeclared), `2` = Computational & Natural Sciences, `3` = Engineering & Technology, `4` = Business & Economics, `5` = Social Sciences, Humanities, & Law, `6` = Health & Life Sciences, `7` = Other | `-99` |
@@ -113,8 +113,8 @@
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | `oe_wrong_advice` | `F2` | Open-ended: Time peer advice turned out wrong | String (1000) | Nominal | Raw anonymized text |
 | `oe_afterwards` | `F3` | Open-ended: Action taken afterwards | String (1000) | Nominal | Raw anonymized text |
-| `oe_f2_theme` | — | Primary theme code for F2 (from qualitative coding scheme) | Numeric | Nominal | See `open_ended_coding_scheme.md` |
-| `oe_f3_theme` | — | Primary theme code for F3 (from qualitative coding scheme) | Numeric | Nominal | See `open_ended_coding_scheme.md` |
+| `oe_f2_theme` | N/A | Primary theme code for F2 (from qualitative coding scheme) | Numeric | Nominal | See `open_ended_coding_scheme.md` |
+| `oe_f3_theme` | N/A | Primary theme code for F3 (from qualitative coding scheme) | Numeric | Nominal | See `open_ended_coding_scheme.md` |
 
 ---
 

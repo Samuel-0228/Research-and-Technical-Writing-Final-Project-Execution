@@ -10,12 +10,12 @@
 | Channel / Group Type | Academic Level / College Focus | Initial Post Status | Re-post / Reminder Status | Notes |
 | :--- | :--- | :--- | :--- | :--- |
 | Freshman General & Placement Groups | 1st Year (Pre-placement) | Pending / Active | Pending | Prioritize freshman reach for department-placement relevance |
-| CNCS Batch & Department Groups | 2nd–4th Year (CS, IS, Math, Stats) | Pending / Active | Pending | — |
-| Engineering & Technology (AAiT / EiABC) | 2nd–5th Year | Pending / Active | Pending | — |
-| Business & Economics Groups | 2nd–4th Year | Pending / Active | Pending | — |
-| Social Sciences, Humanities & Law Groups | 2nd–4th Year | Pending / Active | Pending | — |
-| Health & Life Sciences Groups | 2nd–5th Year | Pending / Active | Pending | — |
-| Informal Senior Q&A / General AAU Channels | Mixed batches | Pending / Active | Pending | — |
+| CNCS Batch & Department Groups | 2nd–4th Year (CS, IS, Math, Stats) | Pending / Active | Pending | N/A |
+| Engineering & Technology (AAiT / EiABC) | 2nd–5th Year | Pending / Active | Pending | N/A |
+| Business & Economics Groups | 2nd–4th Year | Pending / Active | Pending | N/A |
+| Social Sciences, Humanities & Law Groups | 2nd–4th Year | Pending / Active | Pending | N/A |
+| Health & Life Sciences Groups | 2nd–5th Year | Pending / Active | Pending | N/A |
+| Informal Senior Q&A / General AAU Channels | Mixed batches | Pending / Active | Pending | N/A |
 
 ---
 
