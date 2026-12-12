@@ -26,6 +26,8 @@ According to the course guidelines, the final report deliverables will comprise:
 
 ## Formatting Standards
 
-- **Length:** Maximum 10-15 A4 pages (excluding references and appendices).
+- **Length:** Use the current submission requirement's stricter limit of no more than 10 main-text A4 pages, excluding references and appendices. The 10-15-page range above is general project guidance and does not override a stricter final instruction.
 - **Font & Spacing:** Times New Roman, 12pt, double-spaced, 1-inch margins.
 - **Citation Format:** APA 7th Edition.
+
+The `submission_handoff.md` file records final team confirmations and export/privacy checks that remain before submission. Contribution, AI-use, and ethics statements must be confirmed by the team; planning assignments alone do not verify actual contributions.
