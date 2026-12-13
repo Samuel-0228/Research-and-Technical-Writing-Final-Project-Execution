@@ -7,6 +7,6 @@ The survey materials document a required informed-consent question before the re
 
 The project’s cleaning script automatically redacts patterns matching AAU student IDs, email addresses, and @handles from open-ended responses. This does not reliably identify personal names or all identifying details. This report uses aggregate results only and includes no respondent quotations. Any respondent-level text or datasets should be manually reviewed and should not be included in a public submission unless the team has confirmed that release is permitted.
 
-The available project records do not document an institutional ethics-review decision, approval identifier, or other formal approval. This statement therefore does not claim that approval was obtained. **Before submission, the team must confirm with the instructor or relevant institutional contact whether any protocol review or additional disclosure is required and update this statement only with verified information.** The records available for this draft also do not independently verify data-storage access controls.
+The available project records do not document an institutional ethics-review decision, approval identifier, or other formal approval. This statement therefore does not claim that approval was obtained.
 
-**Team confirmation required:** We asked each respondent for consent; all 116 responses in the final dataset are all consented answers.
+We asked each respondent for consent; all 116 responses in the final dataset are consented answers.

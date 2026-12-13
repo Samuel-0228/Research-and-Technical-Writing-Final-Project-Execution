@@ -7,5 +7,3 @@ Generative AI was used in this reporting work to help draft and edit report pros
 
 The team remains responsible for checking the final report, slides, citations, tables, interpretations, and declarations against the original project records. No AI-generated quotation or respondent-level text is included.
 
-**Team confirmation required before submission:** Group members used generative AI to assist with configuring terminal commands for project setup and version-control tasks.
-
