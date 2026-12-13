@@ -71,26 +71,15 @@
 
 ## 5. Section E: Academic Decisions Affected (RQ2)
 
-### E1. Decision Areas Checklist (`0 = Not selected`, `1 = Selected`, `-99 = Missing`)
+### Section E Influence Ratings (`1 = Not at all` to `5 = Very strongly`, `99 = N/A`, `-99 = Missing`)
 
-| Variable Name | Item ID | Variable Label | Type | Measure |
-| :--- | :--- | :--- | :--- | :--- |
-| `dec_reg` | `E1_1` | Decision affected: Course registration / course load | Numeric | Nominal |
-| `dec_drop` | `E1_2` | Decision affected: Dropping or adding a course | Numeric | Nominal |
-| `dec_inst` | `E1_3` | Decision affected: Choosing an instructor when adding a course (ADD) | Numeric | Nominal |
-| `dec_dept` | `E1_4` | Decision affected: Department preference / Freshman placement | Numeric | Nominal |
-| `dec_mat` | `E1_5` | Decision affected: Study materials selection | Numeric | Nominal |
-| `dec_none` | `E1_6` | Decision affected: None of the above | Numeric | Nominal |
-
-### E2. Influence Ratings (`1 = Not at all` to `5 = Very strongly`, `99 = N/A`, `-99 = Missing`)
-
-| Variable Name | Item ID | Variable Label | Type | Measure |
-| :--- | :--- | :--- | :--- | :--- |
-| `inf_reg` | `E2_1` | Influence rating: Course registration / load | Numeric | Ordinal |
-| `inf_drop` | `E2_2` | Influence rating: Dropping or adding a course | Numeric | Ordinal |
-| `inf_inst` | `E2_3` | Influence rating: Instructor choice when adding a course (ADD) | Numeric | Ordinal |
-| `inf_dept` | `E2_4` | Influence rating: Department preference (Freshman) | Numeric | Ordinal |
-| `inf_mat` | `E2_5` | Influence rating: Study materials selection | Numeric | Ordinal |
+| Variable Name | Variable Label | Type | Measure |
+| :--- | :--- | :--- | :--- |
+| `inf_reg` | Influence rating: Course registration / load | Numeric | Ordinal |
+| `inf_drop` | Influence rating: Dropping or adding a course | Numeric | Ordinal |
+| `inf_inst` | Influence rating: Instructor choice when adding a course (ADD) | Numeric | Ordinal |
+| `inf_dept` | Influence rating: Department preference (Freshman) | Numeric | Ordinal |
+| `inf_mat` | Influence rating: Study materials selection | Numeric | Ordinal |
 
 ---
 

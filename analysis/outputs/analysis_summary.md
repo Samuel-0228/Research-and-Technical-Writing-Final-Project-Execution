@@ -92,4 +92,4 @@
 | Wasted Time on Outdated Materials        | Year Group    |  0.229 |    2 | 0.892     |                    1 |
 | Wasted Time on Outdated Materials        | College Group |  0.044 |    2 | 0.978     |                    0 |
 
-> The final export contains E2 influence ratings but no instructor-related negative-outcome option. That outcome is therefore not estimated as zero or included in the negative-outcome summary.
+> The final export contains five Section E influence ratings but no instructor-related negative-outcome option. That outcome is therefore not estimated as zero or included in the negative-outcome summary.

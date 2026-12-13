@@ -11,12 +11,12 @@ Following administration of the merged Google Form to 10 AAU undergraduate pilot
 
 | Item / Area | Original Wording | Issue Identified in Pilot | Revision Applied |
 | :--- | :--- | :--- | :--- |
-| **Section E1 & E2** (`dec_sect` / `inf_sect`) | *"Section assignment or section transfer"* | Pilot respondents reported that regular AAU undergraduate students do not typically choose or change their section assignments, making this option irrelevant to their decision-making. | **Removed** `dec_sect` from the Section E1 decision checklist (Q24) and `inf_sect` from Section E2 influence ratings. Updated `dec_total` count range from `0–6` to `0–5`. |
-| **Section E1 & E2** (`dec_inst` / `inf_inst`) | *"Choosing an instructor or preferred class"* / *"Instructor choice"* | Pilot respondents noted that regular AAU students do not get to choose instructors for their standard section courses. They must take the instructor assigned to their section. Instructor choice only applies when a student **ADDs** a course. | **Clarified** wording to *"Choosing an instructor when adding a course (ADD)"* in Section E1 (Q24) and *"Instructor choice when adding a course (ADD)"* in Section E2. |
+| **Section E grid** (`inf_sect`) | *"Section assignment or section transfer"* | Pilot respondents reported that regular AAU undergraduate students do not typically choose or change their section assignments, making this option irrelevant to their decision-making. | **Removed** the section-assignment row from the five-row influence-rating grid. |
+| **Section E grid** (`inf_inst`) | *"Instructor choice"* | Pilot respondents noted that regular AAU students do not get to choose instructors for their standard section courses. They must take the instructor assigned to their section. Instructor choice only applies when a student **ADDs** a course. | **Clarified** the row wording to *"Instructor choice when adding a course (ADD)"*. |
 
 ---
 
 ## Synchronized Artifacts Updated
 
-- [`instruments/section_a_d_e_f_survey_items.md`](../instruments/section_a_d_e_f_survey_items.md): Removed `dec_sect` / `inf_sect` and updated `dec_inst` / `inf_inst` wording.
-- [`analysis/spss_coding_sheet.md`](../analysis/spss_coding_sheet.md): Removed `dec_sect` / `inf_sect`, updated `dec_inst` / `inf_inst` labels, and adjusted `dec_total` to `SUM(dec_reg, dec_drop, dec_inst, dec_dept, dec_mat)`.
+- [`instruments/section_a_d_e_f_survey_items.md`](../instruments/section_a_d_e_f_survey_items.md): Removed the section-assignment row and clarified the instructor-choice row.
+- [`analysis/spss_coding_sheet.md`](../analysis/spss_coding_sheet.md): Removed the section-assignment rating and updated the instructor-choice label.

@@ -58,15 +58,15 @@ research-final/
 
 | Directory | Purpose & Required Artifacts |
 | :--- | :--- |
-| [`proposal/`](file:///home/lap/Downloads/thefolders/research-final/proposal/) | Houses the instructor-approved research proposal (`approved_proposal.pdf`), editable revisions (`proposal_revised.docx`), and a markdown summary of objectives and scope. |
-| [`instruments/`](file:///home/lap/Downloads/thefolders/research-final/instruments/) | Contains the operationalized measurement instruments (`questionnaire.md`), adapted constructs (Mayer et al. trust dimensions, Information Adoption Model), and survey distribution protocols. |
-| [`pilot-study/`](file:///home/lap/Downloads/thefolders/research-final/pilot-study/) | Documents the initial pilot study ($N = 10$), debriefing logs, clarity/ambiguity feedback, and the audit trail of modifications made to the instruments. |
-| [`data/`](file:///home/lap/Downloads/thefolders/research-final/data/) | Houses data management documentation, the complete variable codebook (`codebook.md`), and segregated raw/processed data storage adhering to research ethics. |
-| [`analysis/`](file:///home/lap/Downloads/thefolders/research-final/analysis/) | Contains executable Python analysis scripts (`analysis_pipeline.py`), dependency definitions (`requirements.txt`), and reproduction steps for regression and ANOVA models. |
-| [`report/`](file:///home/lap/Downloads/thefolders/research-final/report/) | Contains the final academic research report manuscript, Group Contribution Statement (1-page max), AI Usage Declaration, and Ethics Statement. |
-| [`presentation/`](file:///home/lap/Downloads/thefolders/research-final/presentation/) | Stores the group's final presentation slide deck, speaker allocations, and presentation structure. |
-| [`meeting-notes/`](file:///home/lap/Downloads/thefolders/research-final/meeting-notes/) | Demonstrates continuous collaborative workflow through dated logs of group deliberations, decisions, and weekly sprint commitments. |
-| [`references/`](file:///home/lap/Downloads/thefolders/research-final/references/) | Comprehensive bibliographic database in BibTeX format (`references.bib`), APA 7th edition reference list, and a synthesized literature matrix. |
+| [`proposal/`](proposal/) | Houses the instructor-approved research proposal (`approved_proposal.pdf`), editable revisions (`proposal_revised.docx`), and a markdown summary of objectives and scope. |
+| [`instruments/`](instruments/) | Contains the operationalized measurement instruments (`section_a_d_e_f_survey_items.md`, `section_b_c_trust_and_quality.md`), adapted constructs (Mayer et al. trust dimensions, Information Adoption Model), and ethics/consent protocol. |
+| [`pilot-study/`](pilot-study/) | Documents the initial pilot study ($N = 10$), debriefing logs, clarity/ambiguity feedback, and the audit trail of modifications made to the instruments. |
+| [`data/`](data/) | Houses data management documentation, cleaning script (`clean_survey_data.py`), response tracker, and segregated raw/processed data storage adhering to research ethics. |
+| [`analysis/`](analysis/) | Contains executable Python analysis scripts (`analysis_pipeline.py`), coding sheet (`spss_coding_sheet.md`), dependency definitions (`requirements.txt`), and generated outputs (`outputs/`). |
+| [`report/`](report/) | Contains the final academic research report manuscript (`final_report.md`, `final_report.pdf`, `final_report.docx`), Group Contribution Statement, AI Usage Declaration, and Ethics Statement. |
+| [`presentation/`](presentation/) | Stores the group's final presentation slide deck (`Presentation.pptx`) and presentation structure (`presentation_structure.md`). |
+| [`meeting-notes/`](meeting-notes/) | Demonstrates continuous collaborative workflow through dated logs of group deliberations, decisions, and weekly sprint commitments. |
+| [`references/`](references/) | Comprehensive bibliographic database in BibTeX format (`references.bib`) and a synthesized literature matrix (`literature_matrix.md`). |
 
 ---
 
@@ -76,13 +76,13 @@ research-final/
 - **Statistical Analysis:** Python 3.10+ (`pandas`, `numpy`, `scipy`, `statsmodels`, `pingouin`, `matplotlib`, `seaborn`) / SPSS.
 - **Reference Management:** BibTeX, Zotero (formatted according to APA 7th Edition standards).
 - **Version Control:** Git & GitHub (collaborative branching, code/data reviews, and iterative commits).
-- **Dataset:** Primary survey dataset of $N \approx 150\text{--}200$ AAU undergraduate students.
+- **Dataset:** Primary survey dataset of $N = 116$ AAU undergraduate students.
 
 ---
 
 ## Reproduction & Analysis Instructions *(Phase 4 Workflow)*
 
-Once primary survey collection is completed in Phase 3, the statistical analysis and artifact generation will be executed using the following steps:
+To reproduce the statistical analysis and generated figures from the cleaned dataset, run the following steps:
 
 ### 1. Clone the Repository
 ```bash

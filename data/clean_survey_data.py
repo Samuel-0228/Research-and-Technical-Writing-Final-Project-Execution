@@ -4,7 +4,7 @@ Survey Data Cleaning, Recoding & De-identification Script.
 Reads a raw Google Forms CSV export (e.g., from data/raw/), filters to
 consented respondents, maps Likert text labels to numeric codes (1-5) per
 analysis/spss_coding_sheet.md, reverse-codes rely_2, computes composite scale
-means, reverses Q20/Q21 for their reversed presented anchors, preserves optional E2 influence ratings, scrubs accidental PII (emails,
+means, reverses Q20/Q21 for their reversed presented anchors, preserves the five Section E influence ratings, scrubs accidental PII (emails,
 @handles, AAU IDs) from open-ended responses, prints a year/department quota
 summary, and optionally writes the cleaned CSV to data/processed/.
 

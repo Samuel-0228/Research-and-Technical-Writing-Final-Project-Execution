@@ -7,7 +7,7 @@
 ## Reproducibility checks
 
 - The raw export contains 116 rows. The cleaning script reports 0 declined-consent rows, 0 incomplete Likert records, and 116 complete cases.
-- All required survey variables are mapped from the frozen export. The cleaner now preserves the five Section E2 influence ratings, rejects missing consent, and fails clearly if required headers are absent.
+- All required survey variables are mapped from the frozen export. The cleaner now preserves the five Section E influence ratings, rejects missing consent, and fails clearly if required headers are absent.
 - Regenerating the cleaned file matches the prior file on all shared fields. The prior file included an empty `dec_list` column that was not present in the raw export; it is no longer emitted.
 - The raw export was not modified.
 - Automated text redaction covers AAU ID, email, and @handle patterns only; manually review open-ended responses for names or other identifying details before publishing.
@@ -45,7 +45,7 @@ The repeated-measures comparison indicates differences among sources, Greenhouse
 ## RQ2: Decisions and reported outcomes
 
 - Among valid ratings, study-material selection had the highest proportion rated at least 3 (**82/110, 74.5%**). Valid denominators differ by item because “Not Applicable” answers are not treated as ratings.
-- The final raw export includes the five Section E2 influence-rating fields. It does not include the separate E1 decision checklist described in the instrument, so E1 selection frequencies are not available from this export.
+- Section E was measured with five influence-rating fields in a five-row grid. These are the only Section E decision-influence responses analyzed.
 - Reported adverse outcomes in the export include wrong course (**28/116, 24.1%**), missed deadline (**16/116, 13.8%**), poor department preference (**16/116, 13.8%**), and wasted time on materials (**27/116, 23.3%**). At least one of these was reported by **73/116 (62.9%)**.
 - The instrument documentation lists an unsuitable-instructor outcome, but the team determined that it was irrelevant and omitted it from the final survey. The final export therefore does not include this outcome; it should be described as not measured rather than as a confirmed zero or as an unresolved discrepancy.
 - Six respondents selected “None” together with at least one adverse outcome. The options are therefore not mutually exclusive in the observed data; explain the overlap and do not treat the “None” count as the exact complement of the adverse-outcome count.

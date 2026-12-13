@@ -1,6 +1,6 @@
 # Group Meeting 02: Instrument Development & Coding Setup
 
-**Location:** Campus Group Study Session & Telegram Call  
+**Location:** Telegram Group
 
 ---
 

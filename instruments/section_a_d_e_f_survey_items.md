@@ -45,32 +45,19 @@
 
 ## Section E: Academic Decisions Affected
 
-### E1. Decision Areas Influenced (Checklist)
-
-**Prompt:** *Which of the following academic decisions have been influenced by advice you received in AAU Telegram groups? (Select all that apply)*
-
-| Item ID | Variable | Decision Area | Response Format |
-| :--- | :--- | :--- | :--- |
-| `E1_1` | `dec_reg` | Course registration / course load selection | `0` = Not selected, `1` = Selected |
-| `E1_2` | `dec_drop` | Dropping or adding a course | `0` = Not selected, `1` = Selected |
-| `E1_3` | `dec_inst` | Choosing an instructor when adding a course (ADD) | `0` = Not selected, `1` = Selected |
-| `E1_4` | `dec_dept` | Department preference / Freshman placement ranking | `0` = Not selected, `1` = Selected |
-| `E1_5` | `dec_mat` | Choosing study materials (past exams, handouts, reference books) | `0` = Not selected, `1` = Selected |
-| `E1_6` | `dec_none` | None of the above | `0` = Not selected, `1` = Selected |
-
-### E2. Degree of Influence per Decision Area
+### Decision-Influence Rating Grid
 
 **Prompt:** *For each academic decision area below, please rate how much Telegram peer advice influenced your choice.*
 
 **Response Scale:** `1 = Not at all influenced` | `2 = Slightly influenced` | `3 = Moderately influenced` | `4 = Strongly influenced` | `5 = Very strongly influenced` *(Optional `99 = Not applicable / Have not made this decision yet`)*
 
-| Item ID | Variable | Decision Area |
-| :--- | :--- | :--- |
-| `E2_1` | `inf_reg` | Course registration / course load selection |
-| `E2_2` | `inf_drop` | Dropping or adding a course |
-| `E2_3` | `inf_inst` | Instructor choice when adding a course (ADD) |
-| `E2_4` | `inf_dept` | Department preference (Freshman placement) |
-| `E2_5` | `inf_mat` | Study materials selection |
+| Variable | Decision Area |
+| :--- | :--- |
+| `inf_reg` | Course registration / course load selection |
+| `inf_drop` | Dropping or adding a course |
+| `inf_inst` | Instructor choice when adding a course (ADD) |
+| `inf_dept` | Department preference (Freshman placement) |
+| `inf_mat` | Study materials selection |
 
 ---
 

@@ -514,7 +514,7 @@ def write_markdown_summary(
         "## 6. RQ2: Chi-Square Tests by Year & College Group",
         format_p_values(chi_df, ["p_value"]).to_markdown(index=False),
         "",
-        "> The final export contains E2 influence ratings but no instructor-related negative-outcome option. That outcome is therefore not estimated as zero or included in the negative-outcome summary.",
+        "> The final export contains five Section E influence ratings but no instructor-related negative-outcome option. That outcome is therefore not estimated as zero or included in the negative-outcome summary.",
     ]
     (OUT_DIR / "analysis_summary.md").write_text("\n".join(md), encoding="utf-8")
 

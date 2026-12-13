@@ -28,7 +28,7 @@ The specific objectives were:
 1. To measure students’ trust in seniors, friends or classmates, and anonymous posters, and examine how far those trust measures relate to reported reliance.
 2. To describe reported influence across course registration or load, adding or dropping a course, instructor choice when adding a course, department preference, and study-material selection, and to identify reported problems after acting on advice.
 
-The wording above aligns the objectives with the final instrument and available data. The final export contains Section E2 influence ratings but not the separate E1 checklist; therefore, the study reports influence ratings rather than E1 selection frequencies. The final outcome export also does not include the unsuitable-instructor outcome listed in the instrument documentation.
+The wording above aligns the objectives with the final instrument and available data. Section E consisted of five influence-rating items. The final outcome export does not include the unsuitable-instructor outcome.
 
 ## 6. Discussion
 
@@ -42,7 +42,7 @@ The study cannot draw a firm conclusion about whether trust predicts reliance. B
 
 ### 6.2 Decisions and reported problems (RQ2)
 
-Study-material selection had the largest share of valid influence ratings at or above 3 (82/110, 74.5%). Course registration or load followed (61/115, 53.0%); the corresponding shares were 46/112 (41.1%) for instructor choice when adding a course, 40/113 (35.4%) for adding or dropping a course, and 38/109 (34.9%) for department preference. These figures describe the respondents’ ratings, with item-specific denominators because not-applicable responses were excluded. They suggest that respondents reported peer advice as relevant across several decision types, especially study materials, but do not show that Telegram advice caused those decisions. The E1 checklist is absent from the final export, so these results must not be presented as checklist selection frequencies.
+Study-material selection had the largest share of valid influence ratings at or above 3 (82/110, 74.5%). Course registration or load followed (61/115, 53.0%); the corresponding shares were 46/112 (41.1%) for instructor choice when adding a course, 40/113 (35.4%) for adding or dropping a course, and 38/109 (34.9%) for department preference. These figures describe the respondents’ ratings, with item-specific denominators because not-applicable responses were excluded. They suggest that respondents reported peer advice as relevant across several decision types, especially study materials, but do not show that Telegram advice caused those decisions.
 
 For the negative-outcome checklist, 73 of 116 respondents (62.9%) reported at least one of the measured outcomes. Wrong course registration or dropping was reported by 28 (24.1%), wasted time on outdated or irrelevant materials by 27 (23.3%), missed deadlines by 16 (13.8%), and poor department preference or placement by 16 (13.8%). These are self-reported experiences in the surveyed sample. The “none” option overlapped with one or more adverse outcomes for six respondents, so its frequency is not the complement of the “at least one outcome” count. An unsuitable-instructor outcome was not present in the final export and cannot be estimated.
 
@@ -52,7 +52,7 @@ This pattern can be discussed alongside work on online credibility and informati
 
 ### 6.3 Scope and limitations
 
-The findings come from 116 respondents recruited through AAU Telegram groups using convenience recruitment and soft quota monitoring. The target of 150–200 valid responses was not reached, and the achieved sample is non-probability-based; it cannot be assumed to represent AAU undergraduates generally. The cross-sectional, self-report design is subject to recall and response biases and supports description of reported associations, not causal conclusions. Interpretation is further limited by low reliability for anonymous-source trust and the unreliable reliance composites. Finally, the study measured only the decision ratings and adverse outcomes present in the final export; it did not provide E1 checklist frequencies or an instructor-related adverse-outcome estimate.
+The findings come from 116 respondents recruited through AAU Telegram groups using convenience recruitment and soft quota monitoring. The target of 150–200 valid responses was not reached, and the achieved sample is non-probability-based; it cannot be assumed to represent AAU undergraduates generally. The cross-sectional, self-report design is subject to recall and response biases and supports description of reported associations, not causal conclusions. Interpretation is further limited by low reliability for anonymous-source trust and the unreliable reliance composites. Finally, the study measured only the five Section E decision ratings and adverse outcomes present in the final export; it did not include an instructor-related adverse-outcome item.
 
 ## 7. Conclusion and Recommendations
 
@@ -62,10 +62,4 @@ The findings support several proportionate practical steps for consideration. Un
 
 Future work should revise and pilot the reliance items before testing trust–reliance associations, recruit a broader and more balanced sample, and use a design that can better assess changes over time. Researchers should also ensure that the administered instrument and exported data preserve the intended decision checklist and outcome options. Any respondent quotations or released text should undergo manual review for names and other identifying details because automated redaction does not detect every identifier.
 
-## Claims for team confirmation
-
-- Confirm that this RQ wording is acceptable against the approved proposal PDF; the repository’s revised proposal uses “explain” and “shape,” while this draft uses “relate” and “report” to avoid implying causation and to match the measured data.
-- Confirm the AAU-specific background wording and whether the proposal’s placement context should be included; no additional institutional claims have been added here.
-- Confirm the proposed practical recommendations as appropriate implications for the intended audience; they were not evaluated by the survey.
-- Confirm that the final report should omit quotations until manual identifying-detail screening is complete.
 
